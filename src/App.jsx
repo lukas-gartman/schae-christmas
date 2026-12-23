@@ -120,8 +120,8 @@ function App() {
             <img src={`${assetBase}christmas-with-schae.jpg`} alt="A Christmas photo of Schae" onLoad={(event) => event.currentTarget.parentElement.classList.add('has-image')} onError={(event) => { event.currentTarget.hidden = true }} />
             {/* <figcaption>Add a Christmas photo</figcaption> */}
           </figure>
-          <div className="ornament ornament-one" aria-hidden="true">✳</div>
-          <div className="ornament ornament-two" aria-hidden="true">✳</div>
+          <div className="ornament ornament-one" aria-hidden="true" />
+          <div className="ornament ornament-two" aria-hidden="true" />
           <div className="light-string" aria-hidden="true">{Array.from({ length: 9 }, (_, index) => <i key={index} style={{ '--light': index }} />)}</div>
           <p className="scene-index">01 <span>/</span> 04</p>
         </div>

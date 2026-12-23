@@ -31,7 +31,7 @@
 .text-link span { display: inline-block; margin-left: 12px; transition: transform 160ms ease; }
 .text-link:hover span { transform: translateY(3px); }
 .light-link { color: var(--cream); }
-.ornament { position: absolute; z-index: 1; color: var(--lime); font-size: 88px; line-height: 1; animation: turn 26s linear infinite; }
+.ornament { position: absolute; z-index: 1; width: 1em; height: 1em; color: var(--lime); background: currentColor; clip-path: polygon(50% 0%, 60% 35%, 75% 13%, 66% 40%, 100% 50%, 66% 60%, 75% 87%, 60% 65%, 50% 100%, 40% 65%, 25% 87%, 34% 60%, 0% 50%, 34% 40%, 25% 13%, 40% 35%); font-size: 88px; animation: turn 26s linear infinite; }
 .ornament-one { top: 11%; right: 12%; }
 .ornament-two { right: 31%; bottom: 9%; font-size: 34px; animation-direction: reverse; }
 .light-string { position: absolute; top: -36px; right: 0; left: 0; display: flex; justify-content: space-around; height: 80px; border-top: 2px solid rgb(245 239 223 / 70%); }
