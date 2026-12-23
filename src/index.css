@@ -1,0 +1,38 @@
+:root {
+  font-family: 'Avenir Next', 'Trebuchet MS', sans-serif;
+  color: #201f1b;
+  background: #e8dfcb;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.45;
+
+  --ink: #201f1b;
+  --cream: #f5efdf;
+  --red: #df4738;
+  --green: #1c332d;
+  --lime: #d7ed63;
+  --display: Georgia, 'Times New Roman', serif;
+  --label: 'Courier New', monospace;
+}
+
+* { box-sizing: border-box; }
+html { min-width: 320px; overflow-x: clip; scroll-behavior: smooth; scroll-snap-type: y proximity; }
+body { min-width: 320px; margin: 0; overflow-x: clip; }
+button, a { font: inherit; }
+button { color: inherit; }
+a { color: inherit; }
+::selection { color: var(--ink); background: var(--lime); }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 5px; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

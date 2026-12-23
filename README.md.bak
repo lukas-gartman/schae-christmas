@@ -1,0 +1,39 @@
+# Schae's Christmas Surprise
+
+A four-scene, mobile-first Christmas concert reveal. It uses snowfall, twinkling tree lights, scroll entrances, a concert photo, tour artwork, and a final ticket-photo reveal. Sound starts only after the recipient taps the reveal button, as required by mobile browsers.
+
+## Run locally
+
+```sh
+npm install
+npm run dev
+```
+
+Run checks with `npm run lint` and `npm run build`.
+
+## Deploy to GitHub Pages
+
+The Vite build is configured for `https://lukas-gartman.github.io/schae-christmas/`.
+
+1. Create a GitHub repository named `schae-christmas` under `lukas-gartman`.
+2. Push this project to the repository's `main` branch.
+3. In the repository, open **Settings > Pages** and set the build and deployment source to **GitHub Actions**.
+4. The workflow in `.github/workflows/pages.yml` builds and deploys the site on every push to `main`. The first run can also be started from the repository's **Actions** tab.
+
+After the workflow completes, the site will be available at `https://lukas-gartman.github.io/schae-christmas/`.
+
+## Add your photos
+
+- `public/assets/christmas-with-schae.jpg`: optional Christmas photo in the opening scene.
+- `public/assets/concert-memory.jpg`: optional favorite concert or shared-memory photo in the build-up scene.
+- `public/assets/two-tickets.png`: your two-ticket image in the final scene beside the event details. This is the main ticket reveal and currently has a designed placeholder.
+- `public/assets/gothenburg-night.jpg`: concert crowd photo used in the build-up scene; already present.
+- `public/assets/nickelback-tour-poster.jpg`: tour poster shown with the band reveal; copied from `gbg-tour.jpg`.
+- `public/assets/drumroll.mp3`: optional drumroll played after tapping the reveal button. If it is missing, a short animated suspense beat plays instead.
+- `public/assets/nickelback-reveal.mp3`: reveal soundtrack; already present. Replace it with the specific track you want to use if needed.
+
+The optional photo frames disappear into the page artwork when their files are missing. The final ticket frame keeps its ticket-shaped placeholder until `two-tickets.png` is added.
+
+## QR code
+
+Deploy the production build to a public HTTPS address before printing the QR code. Encode that final address and scan-test the code with a phone. This page is a gift reveal, not the event ticket itself.
