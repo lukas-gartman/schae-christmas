@@ -4,8 +4,8 @@
 .snow-layer i:nth-child(3n) { width: 6px; height: 6px; opacity: .48; }
 .snow-layer i:nth-child(4n) { width: 2px; height: 2px; }
 
-.scene { position: relative; display: grid; grid-template-columns: minmax(0, 1fr); min-height: 100svh; padding: 84px max(7vw, 28px) 68px; overflow: hidden; scroll-snap-align: start; }
-.scene-inner { position: relative; display: flex; flex-direction: column; justify-content: center; min-width: 0; width: min(1120px, 100%); min-height: calc(100svh - 152px); margin: auto; opacity: .6; transform: translateY(24px); transition: opacity 850ms ease, transform 850ms cubic-bezier(.16, 1, .3, 1); }
+.scene { position: relative; display: grid; grid-template-columns: minmax(0, 1fr); min-height: 100svh; min-height: 100dvh; padding: 84px max(7vw, 28px) 68px; overflow: hidden; scroll-snap-align: start; scroll-snap-stop: always; }
+.scene-inner { position: relative; display: flex; flex-direction: column; justify-content: center; min-width: 0; width: min(1120px, 100%); min-height: calc(100svh - 152px); min-height: calc(100dvh - 152px); margin: auto; opacity: .6; transform: translateY(24px); transition: opacity 850ms ease, transform 850ms cubic-bezier(.16, 1, .3, 1); }
 .scene.is-visible .scene-inner { opacity: 1; transform: translateY(0); }
 .scene h1, .scene h2, .scene p { margin-top: 0; }
 .scene h1, .scene h2 { font-family: var(--display); font-weight: 500; }
@@ -157,7 +157,7 @@
 
 @media (max-width: 760px) {
   .scene { padding: 82px 26px 58px; }
-  .scene-inner { min-height: calc(100svh - 140px); }
+  .scene-inner { min-height: calc(100svh - 140px); min-height: calc(100dvh - 140px); }
   .story-nav { top: 19px; right: 22px; }
   .greeting-layout h1 { max-width: 560px; font-size: 68px; line-height: .98; }
   .ornament-one { top: 14%; right: 10%; font-size: 58px; }
@@ -173,7 +173,7 @@
   .memory-photo-slot { right: 5%; bottom: 77px; width: 112px; }
   .memory-photo-slot figcaption { padding: 6px; font-size: 8px; }
   .revealed-content { grid-template-columns: 1fr; gap: 25px; }
-  .revealed-content h2 { font-size: 76px; }
+  .revealed-content h2 { font-size: clamp(48px, 16vw, 68px); }
   .drumroll-prop-left { left: -24px; }
   .drumroll-prop-right { right: -24px; }
   .tour-artwork { width: min(70%, 220px); }
@@ -198,7 +198,6 @@
   .greeting-layout h1 { font-size: 58px; }
   .christmas-photo-slot { width: 124px; }
   .build-copy h2 { font-size: 43px; }
-  .revealed-content h2 { font-size: 55px; }
   .drumroll-prop { font-size: 32px; }
   .details-layout h2 { font-size: 54px; }
   .event-details { grid-template-columns: 112px 1fr; gap: 12px; }
